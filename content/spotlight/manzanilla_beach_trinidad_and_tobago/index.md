@@ -1,7 +1,7 @@
 +++
 title = "Manzanilla Beach, Trinidad and Tobago"
 date = 2026-11-10T11:49:20+01:00
-tags = ["Reflection", "Beach", "in Trinidad"]
+tags = ["Reflection", "Water", "Beach", "in Trinidad"]
 copyrights = ["Kevin Huggins", "Shutterstock"]
 +++
 

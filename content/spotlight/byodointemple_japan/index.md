@@ -1,7 +1,7 @@
 +++
 title = "Byōdō-inTemple, Japan"
 date = 2026-11-23T09:20:32+01:00
-tags = ["in Japan", "Reflection"]
+tags = ["Water", "in Japan", "Reflection"]
 copyrights = ["Bule Sky Studio", "Shutterstock"]
 +++
 

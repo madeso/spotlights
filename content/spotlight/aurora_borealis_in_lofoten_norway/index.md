@@ -1,7 +1,7 @@
 +++
 title = "Aurora borealis in Lofoten, Norway"
 date = 2026-11-23T17:48:23+01:00
-tags = ["Aurora borealis", "in Norway"]
+tags = ["Water", "Aurora borealis", "in Norway"]
 copyrights = ["Denis Belitsky", "Shutterstock"]
 +++
 

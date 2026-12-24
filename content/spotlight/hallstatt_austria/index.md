@@ -1,7 +1,7 @@
 +++
 title = "Hallstatt, Austria"
 date = 2026-11-23T17:46:07+01:00
-tags = ["in Austria", "Reflection"]
+tags = ["Water", "in Austria", "Reflection"]
 copyrights = ["borchee", "E+", "Getty Images"]
 +++
 

@@ -1,7 +1,7 @@
 +++
 title = "Ballena Marine National Park, Costa Rica"
 date = 2026-12-23T22:39:12+01:00
-tags = ["in Costa Rica", "Water"]
+tags = ["in Costa Rica", "Water", "Beach"]
 copyrights = ["Ben Pipe", "Sime", "eStock Photo"]
 +++
 

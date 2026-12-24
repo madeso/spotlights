@@ -1,7 +1,7 @@
 +++
 title = "Heceta Head, Oregon"
 date = 2026-10-20T11:12:37+02:00
-tags = ["Water", "In Oregon", "Sunset"]
+tags = ["Water", "In Oregon", "Sunset", "Beach"]
 copyrights = ["Adam Jones", "SuperStock"]
 +++
 

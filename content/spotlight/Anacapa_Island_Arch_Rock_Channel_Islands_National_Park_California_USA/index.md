@@ -1,7 +1,7 @@
 +++
 title = "Anacapa Island arch rock, Channel Islands National Park, California, USA"
 date = 2025-03-20T22:06:20+01:00
-tags = ["National Park", "in California", "in USA"]
+tags = ["Water", "Rocks", "National Park", "in California", "in USA"]
 copyrights = ["unknown"]
 +++
 

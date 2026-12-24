@@ -1,7 +1,7 @@
 +++
 title = "Langkawi, Malaysia"
 date = 2026-11-04T12:39:26+01:00
-tags = ["Lighthouse", "Reflection", "in Malaysia"]
+tags = ["Water", "Lighthouse", "Reflection", "in Malaysia"]
 copyrights = [" i'am", "Moment", "Getty Images"]
 +++
 
